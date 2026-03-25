@@ -1,0 +1,7 @@
+interface:
+  display_name: "Academic Digest"
+  short_description: "Daily research email digest: Gmail → Gemini AI filtering → ranked HTML digest. Works for any researcher, any field."
+  brand_color: "#1a3a5c"
+  default_prompt: "Run the academic email digest to filter today's research papers and send a ranked digest"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,43 @@
+{
+  "_comment": "Copy to ~/.config/academic-digest/config.json and fill in values. Or run: python3 setup.py",
+  "gmail": {
+    "address": "your-gmail@gmail.com",
+    "app_password": "xxxx xxxx xxxx xxxx",
+    "label": "acdemic",
+    "lookback_hours": 24
+  },
+  "gemini": {
+    "_comment_keys": "Per-tier dedicated keys: each round uses its own key pool. Get free keys at aistudio.google.com.",
+    "keys": {
+      "lite":  ["key_for_round1_title_filter"],
+      "flash": ["key_for_round2_abstract_scoring"],
+      "pro":   ["key_for_round3_interpretation"]
+    },
+    "_comment_models": "lite (cheapest) → flash (medium) → pro (best). Update model names when new versions release.",
+    "models": {
+      "lite":  "gemini-3.1-flash-lite-preview",
+      "flash": "gemini-3-flash-preview",
+      "pro":   "gemini-3.1-pro-preview"
+    }
+  },
+  "_comment_topics": "primary = your core research focus (scored 9-10 if matched). secondary = related areas to track (scored 5-7). Round 1 uses all topics; Round 2 weights by primary vs secondary.",
+  "research_topics": {
+    "primary": [
+      "COPD alveolar epithelial injury repair",
+      "cigarette smoke lung epithelial regeneration",
+      "AT2 cell stem cell differentiation lung",
+      "lineage tracing lung epithelium"
+    ],
+    "secondary": [
+      "lung epithelial biology general",
+      "single-cell RNA-seq methods",
+      "cell lineage analysis multi-omics"
+    ]
+  },
+  "output": {
+    "recipient_email": "you@example.com",
+    "sender_name": "Academic Digest",
+    "top_n_interpret": 5,
+    "min_score": 6
+  }
+}

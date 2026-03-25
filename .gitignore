@@ -1,0 +1,27 @@
+# Never commit secrets or local config
+config.json
+*.env
+.env*
+*_secret*
+*_credentials*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Logs and temp
+*.log
+/tmp/
+
+# OS
+.DS_Store
+Thumbs.db
